@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-21-general-608n9",
+ "weekStart": "2026-12-21",
+ "mode": "general",
+ "title": "Treści ogólne",
+ "createdAt": "2026-12-21T11:08:21.550Z",
+ "collaborators": [
+  "szymon_igg",
+  "majster_wihajsters"
+ ],
+ "publishHour": 21,
+ "items": [
+  {
+   "id": "2026-12-21-reel-hook-08n9",
+   "kind": "reel_hook",
+   "label": "Rolka – hook sprzedażowy",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-12-21",
+   "dateLabel": "poniedziałek 21.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-12-21-general-608n9/2026-12-21-reel-hook-08n9-v1/reel.mp4",
+    "cover": "media/drafts/2026-12-21-general-608n9/2026-12-21-reel-hook-08n9-v1/cover.jpg"
+   },
+   "caption": "Apple oficjalnie uznało modele iPhone XS Max oraz iPhone 6s Plus za przestarzałe. Oznacza to brak oficjalnego wsparcia serwisowego w autoryzowanych punktach.\n\nPlanujesz zakup używanego iPhone'a w Dzierżoniowie lub okolicach? Pomożemy Ci wybrać sprzęt, który posłuży Ci jeszcze bardzo długo. Szukasz konkretnego modelu? Napisz do nas na DM!\n\n✔ Dzierżoniów i okolice\n✔ Przyjmujemy stare telefony w rozliczeniu\n\n#iphone #xsmax #dzierżoniów #używanyiphone #apple",
+   "music": {
+    "mood": "technologiczny, poważny",
+    "tempo": "średnie",
+    "ideas": [
+     "tech news beat",
+     "minimal ambient electronic"
+    ]
+   },
+   "angle": "News z komentarzem o końcu wsparcia dla iPhone XS Max",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-22-story-08n9",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-22",
+   "dateLabel": "wtorek 22.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-21-general-608n9/2026-12-22-story-08n9-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-23-carousel-offer-08n9",
+   "kind": "carousel_offer",
+   "label": "Karuzela – oferta",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-23",
+   "dateLabel": "środa 23.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-12-21-general-608n9/2026-12-23-carousel-offer-08n9-v1/slide01.jpg",
+     "media/drafts/2026-12-21-general-608n9/2026-12-23-carousel-offer-08n9-v1/slide02.jpg",
+     "media/drafts/2026-12-21-general-608n9/2026-12-23-carousel-offer-08n9-v1/slide03.jpg",
+     "media/drafts/2026-12-21-general-608n9/2026-12-23-carousel-offer-08n9-v1/slide04.jpg",
+     "media/drafts/2026-12-21-general-608n9/2026-12-23-carousel-offer-08n9-v1/slide05.jpg"
+    ]
+   },
+   "caption": "Szukasz sprawdzonego iPhone'a bez ryzyka, jakie niesie zakup z przypadkowych ogłoszeń? W iSelect w Dzierżoniowie stawiamy na pełną uczciwość. Znajdziemy dla Ciebie model, którego szukasz!\n\n✔ Przyjmujemy stare telefony w rozliczeniu – wymień z dopłatą!\n✔ Działamy lokalnie: Dzierżoniów, Bielawa, Pieszyce, Świdnica, Wrocław\n✔ Odbiór osobisty lub szybka wysyłka\n\nNapisz do nas na DM jaki model Cię interesuje – sprawdzimy, co możemy zaproponować.\n\n#iphone #dzierżoniów #używanyiphone #bielawa #świdnica #wymiana",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-24-story-08n9",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-24",
+   "dateLabel": "czwartek 24.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-21-general-608n9/2026-12-24-story-08n9-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-25-reel-angle-08n9",
+   "kind": "reel_angle",
+   "label": "Rolka – inny kąt (POV / porównanie)",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-12-25",
+   "dateLabel": "piątek 25.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-12-21-general-608n9/2026-12-25-reel-angle-08n9-v1/reel.mp4",
+    "cover": "media/drafts/2026-12-21-general-608n9/2026-12-25-reel-angle-08n9-v1/cover.jpg"
+   },
+   "caption": "Brakuje Ci wolnego miejsca w telefonie i od razu kasujesz pamiątkowe zdjęcia? Zatrzymaj się! Najwięcej ukrytych gigabajtów zajmują pliki tymczasowe, pamięć podręczna aplikacji oraz stare załączniki.\n\nJeśli Twój obecny iPhone ma za mało pamięci i nawet po czyszczeniu brakuje miejsca, pora na zmianę. W iSelect pomożemy Ci dobrać pojemniejszy model i przyjmiemy stary telefon w rozliczeniu.\n\n📍 Dzierżoniów i okolice\n💬 Napisz na DM, jaki model Cię interesuje\n\n#iphone #porada #dzierżoniów #używanyiphone #pamięć",
+   "music": {
+    "mood": "energiczny",
+    "tempo": "średnie",
+    "ideas": []
+   },
+   "angle": "Mit czy fakt o czyszczeniu pamięci w telefonie",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-26-story-08n9",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-26",
+   "dateLabel": "sobota 26.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-21-general-608n9/2026-12-26-story-08n9-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-27-carousel-value-08n9",
+   "kind": "carousel_value",
+   "label": "Karuzela – wiedza do zapisania",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-27",
+   "dateLabel": "niedziela 27.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-12-21-general-608n9/2026-12-27-carousel-value-08n9-v1/slide01.jpg",
+     "media/drafts/2026-12-21-general-608n9/2026-12-27-carousel-value-08n9-v1/slide02.jpg",
+     "media/drafts/2026-12-21-general-608n9/2026-12-27-carousel-value-08n9-v1/slide03.jpg",
+     "media/drafts/2026-12-21-general-608n9/2026-12-27-carousel-value-08n9-v1/slide04.jpg",
+     "media/drafts/2026-12-21-general-608n9/2026-12-27-carousel-value-08n9-v1/slide05.jpg"
+    ]
+   },
+   "caption": "Chcesz, aby Twój iPhone działał sprawniej i dłużej na jednym ładowaniu? Przygotowaliśmy krótką checklistę 3 ustawień w iOS, które warto sprawdzić od razu.\n\nZapisz tę karuzelę na później, żeby nie zgubić porad, i prześlij ją komuś, kto też korzysta z iPhone'a!\n\nA jeśli czujesz, że Twój obecny sprzęt powoli domaga się emerytury – napisz do nas na DM. W iSelect w Dzierżoniowie chętnie przyjmiemy Twój stary telefon w rozliczeniu i pomożemy dobrać coś lepszego.\n\n📍 Dzierżoniów i okolice (Bielawa, Pieszyce, Świdnica, Wrocław)\n\n#iphone #porada #ios #dzierżoniów #używanyiphone #zapisz",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  }
+ ]
+}
