@@ -1,0 +1,174 @@
+{
+ "id": "2026-11-30-general-5r71s",
+ "weekStart": "2026-11-30",
+ "mode": "general",
+ "title": "Treści ogólne",
+ "createdAt": "2026-11-30T11:10:23.258Z",
+ "collaborators": [
+  "szymon_igg",
+  "majster_wihajsters"
+ ],
+ "publishHour": 21,
+ "items": [
+  {
+   "id": "2026-11-30-reel-hook-r71s",
+   "kind": "reel_hook",
+   "label": "Rolka – hook sprzedażowy",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-11-30",
+   "dateLabel": "poniedziałek 30.11",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-11-30-general-5r71s/2026-11-30-reel-hook-r71s-v1/reel.mp4",
+    "cover": "media/drafts/2026-11-30-general-5r71s/2026-11-30-reel-hook-r71s-v1/cover.jpg"
+   },
+   "caption": "Nie daj się nabrać na tanie telefony u operatora w Dzierżoniowie i okolicach. Zobacz, dlaczego raty 0% lub gotówka w niezależnym sklepie to oszczędność do 2000 zł. \n\nSzukasz sprawdzonego sprzętu bez zbędnych zobowiązań? Napisz do nas na DM!\n\n#używanyiphone #dzierżoniów #oszacujkoszty #biznes #apple",
+   "music": {
+    "mood": "pewny siebie, biznesowy",
+    "tempo": "średnie",
+    "ideas": [
+     "Lo-fi business beat",
+     "Tech chill background",
+     "Corporate modern rhythm"
+    ]
+   },
+   "angle": "News z komentarzem: Antyweb alarmuje o drogich abonamentach",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-01-story-r71s",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-01",
+   "dateLabel": "wtorek 1.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-11-30-general-5r71s/2026-12-01-story-r71s-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-02-carousel-offer-r71s",
+   "kind": "carousel_offer",
+   "label": "Karuzela – oferta",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-02",
+   "dateLabel": "środa 2.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-11-30-general-5r71s/2026-12-02-carousel-offer-r71s-v1/slide01.jpg",
+     "media/drafts/2026-11-30-general-5r71s/2026-12-02-carousel-offer-r71s-v1/slide02.jpg",
+     "media/drafts/2026-11-30-general-5r71s/2026-12-02-carousel-offer-r71s-v1/slide03.jpg",
+     "media/drafts/2026-11-30-general-5r71s/2026-12-02-carousel-offer-r71s-v1/slide04.jpg"
+    ]
+   },
+   "caption": "Szukasz nowego iPhone'a i chcesz wymienić swój stary telefon? W @iselect_hub w Dzierżoniowie robimy to bez stresu. \n\n✔ Przyjmujemy stare modele w rozliczeniu\n✔ Pomagamy dobrać idealny sprzęt\n✔ Odbiór osobisty lub szybka wysyłka\n\nNapisz do nas na DM jaki model Cię interesuje - znajdziemy go dla Ciebie! \n\n#iphone #dzierżoniów #używanyiphone #wymiana #applepolska",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-03-story-r71s",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-03",
+   "dateLabel": "czwartek 3.12",
+   "status": "published",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-11-30-general-5r71s/2026-12-03-story-r71s-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-04-reel-angle-r71s",
+   "kind": "reel_angle",
+   "label": "Rolka – inny kąt (POV / porównanie)",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-12-04",
+   "dateLabel": "piątek 4.12",
+   "status": "sent",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-11-30-general-5r71s/2026-12-04-reel-angle-r71s-v1/reel.mp4",
+    "cover": "media/drafts/2026-11-30-general-5r71s/2026-12-04-reel-angle-r71s-v1/cover.jpg"
+   },
+   "caption": "Matowe szkło na telefonie wygląda ciekawie, ale po roku testów widać jego spore minusy. Spadek ostrości ekranu potrafi zirytować każdego fana Apple. \n\nA Ty jakie szkło wybierasz do swojego iPhone'a? Napisz w komentarzu MAT lub KLASYK!\n\n#iphone #dzierżoniów #porady #ekran #szkłoochronne",
+   "music": {
+    "mood": "spokojny, technologiczny",
+    "tempo": "wolne",
+    "ideas": [
+     "Ambient tech minimalism",
+     "Lofi study beat"
+    ]
+   },
+   "angle": "Mit czy fakt: Czy matowe szkło to dobry wybór?",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-05-story-r71s",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-05",
+   "dateLabel": "sobota 5.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-11-30-general-5r71s/2026-12-05-story-r71s-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-06-carousel-value-r71s",
+   "kind": "carousel_value",
+   "label": "Karuzela – wiedza do zapisania",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-06",
+   "dateLabel": "niedziela 6.12",
+   "status": "published",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-11-30-general-5r71s/2026-12-06-carousel-value-r71s-v1/slide01.jpg",
+     "media/drafts/2026-11-30-general-5r71s/2026-12-06-carousel-value-r71s-v1/slide02.jpg",
+     "media/drafts/2026-11-30-general-5r71s/2026-12-06-carousel-value-r71s-v1/slide03.jpg",
+     "media/drafts/2026-11-30-general-5r71s/2026-12-06-carousel-value-r71s-v1/slide04.jpg"
+    ]
+   },
+   "caption": "Szukasz idealnego momentu na zakup iPhone'a? Grudniu wciąż przynosi świetne okazje na rynku wtórnym i wyprzedaże. Zapisz tę karuzelę na później, żeby mieć pod ręką najważniejsze wskazówki! \n\nPamiętaj, że w @iselect_hub w Dzierżoniowie chętnie przyjmiemy Twój stary telefon w rozliczeniu. \n\nSzukasz konkretnego modelu? Napisz do nas na DM!\n\n#używanyiphone #dzierżoniów #poradnik #zakupy #apple",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": "https://www.instagram.com/p/DgnqmP_n53o/"
+  }
+ ]
+}
