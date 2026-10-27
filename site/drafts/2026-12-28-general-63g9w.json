@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-28-general-63g9w",
+ "weekStart": "2026-12-28",
+ "mode": "general",
+ "title": "Treści ogólne",
+ "createdAt": "2026-12-28T11:08:12.055Z",
+ "collaborators": [
+  "szymon_igg",
+  "majster_wihajsters"
+ ],
+ "publishHour": 21,
+ "items": [
+  {
+   "id": "2026-12-28-reel-hook-3g9w",
+   "kind": "reel_hook",
+   "label": "Rolka – hook sprzedażowy",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-12-28",
+   "dateLabel": "poniedziałek 28.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-12-28-general-63g9w/2026-12-28-reel-hook-3g9w-v1/reel.mp4",
+    "cover": "media/drafts/2026-12-28-general-63g9w/2026-12-28-reel-hook-3g9w-v1/cover.jpg"
+   },
+   "caption": "Nowy rok, nowy telefon? Nie zawsze trzeba przepłacać w salonie. Ewolucja sprzętowa mocno wyhamowała, a roczne czy dwuletnie iPhone'y z najnowszym iOS 27 śmigają tak samo płynnie jak najnowsze flagowce. Szczerość to nasza zasada – w iSelect pokazujemy, że mądry wybór z drugiej ręki to ta sama wygoda za ułamek ceny.\n\nSzukasz sprawdzonego telefonu w Dzierżoniowie lub okolicy? Napisz do nas w wiadomości prywatnej, jaki model Cię interesuje – dobierzemy idealny egzemplarz dla Ciebie.\n\n#używanyiphone #dzierżoniów #bielawa #świdnica #applepolska #technologia",
+   "music": {
+    "mood": "pewny siebie, biznesowy",
+    "tempo": "średnie",
+    "ideas": [
+     "tech beats punchy bass",
+     "hip hop beat instrumental dark",
+     "clean minimal bass line"
+    ]
+   },
+   "angle": "Kontrowersja wokół zakupu nowych rocznych flagowców",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-29-story-3g9w",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-29",
+   "dateLabel": "wtorek 29.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-28-general-63g9w/2026-12-29-story-3g9w-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-30-carousel-offer-3g9w",
+   "kind": "carousel_offer",
+   "label": "Karuzela – oferta",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-30",
+   "dateLabel": "środa 30.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-12-28-general-63g9w/2026-12-30-carousel-offer-3g9w-v1/slide01.jpg",
+     "media/drafts/2026-12-28-general-63g9w/2026-12-30-carousel-offer-3g9w-v1/slide02.jpg",
+     "media/drafts/2026-12-28-general-63g9w/2026-12-30-carousel-offer-3g9w-v1/slide03.jpg",
+     "media/drafts/2026-12-28-general-63g9w/2026-12-30-carousel-offer-3g9w-v1/slide04.jpg",
+     "media/drafts/2026-12-28-general-63g9w/2026-12-30-carousel-offer-3g9w-v1/slide05.jpg"
+    ]
+   },
+   "caption": "Chcesz zmienić telefon na nowszy model bez obciążania budżetu? W iSelect w Dzierżoniowie przyjmujemy telefony w rozliczeniu. Przynosisz swój stary aparat, my wyceniamy go uczciwie na miejscu lub przez DM, a Ty dopłacasz jedynie różnicę do wybranego urządzenia.\n\nZero użerania się z kupującymi w sieci i marnowania czasu. Pomożemy Ci też zgrać zdjęcia i dane ze starego telefonu.\n\nSzukasz konkretnego iPhone'a? Napisz do nas na DM, a dobierzemy idealny model dla Ciebie.\n\n#dzierżoniów #używanyiphone #bielawa #świdnica #ząbkowiceśląskie #wrocław #skuptelefonów",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-31-story-3g9w",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-31",
+   "dateLabel": "czwartek 31.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-28-general-63g9w/2026-12-31-story-3g9w-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2027-01-01-reel-angle-3g9w",
+   "kind": "reel_angle",
+   "label": "Rolka – inny kąt (POV / porównanie)",
+   "format": "reel",
+   "auto": false,
+   "date": "2027-01-01",
+   "dateLabel": "piątek 1.01",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-12-28-general-63g9w/2027-01-01-reel-angle-3g9w-v1/reel.mp4",
+    "cover": "media/drafts/2026-12-28-general-63g9w/2027-01-01-reel-angle-3g9w-v1/cover.jpg"
+   },
+   "caption": "Najnowszy system iOS 27 przyniósł ciche, ale bardzo przydatne nowości dla każdego użytkownika iPhone'a. Priorytetowe wysyłanie zdjęć do iCloud pozwala natychmiast wrzucić noworoczne fotki do chmury, a odświeżona funkcja Udostępnianych Albumów pozwala Twoim znajomym na Androidzie wgrywać zdjęcia przez przeglądarkę w pełnej jakości.\n\nSzukasz używanego iPhone'a, który obsłuży wszystkie te funkcje bez zacięcia? Napisz do nas na DM – dobierzemy model dla Ciebie.\n\n#ios27 #poradyapple #używanyiphone #dzierżoniów #świdnica #bielawa #applepolska",
+   "music": {
+    "mood": "energiczny, nowoczesny",
+    "tempo": "szybkie",
+    "ideas": [
+     "upbeat tech synth beat",
+     "future bass energetic background",
+     "modern electronic groove"
+    ]
+   },
+   "angle": "Ukryte funkcje w systemie iOS 27",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2027-01-02-story-3g9w",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2027-01-02",
+   "dateLabel": "sobota 2.01",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-28-general-63g9w/2027-01-02-story-3g9w-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2027-01-03-carousel-value-3g9w",
+   "kind": "carousel_value",
+   "label": "Karuzela – wiedza do zapisania",
+   "format": "carousel",
+   "auto": true,
+   "date": "2027-01-03",
+   "dateLabel": "niedziela 3.01",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-12-28-general-63g9w/2027-01-03-carousel-value-3g9w-v1/slide01.jpg",
+     "media/drafts/2026-12-28-general-63g9w/2027-01-03-carousel-value-3g9w-v1/slide02.jpg",
+     "media/drafts/2026-12-28-general-63g9w/2027-01-03-carousel-value-3g9w-v1/slide03.jpg",
+     "media/drafts/2026-12-28-general-63g9w/2027-01-03-carousel-value-3g9w-v1/slide04.jpg",
+     "media/drafts/2026-12-28-general-63g9w/2027-01-03-carousel-value-3g9w-v1/slide05.jpg"
+    ]
+   },
+   "caption": "Kupiłeś nowy telefon lub planujesz zmianę sprzętu z drugiej ręki, ale kończy Ci się miejsce w iCloud? Apple ma na to wbudowaną rozwiązanie. Możesz skorzystać z darmowego dysku tymczasowego bez kupowania pakietu chmury.\n\nZapisz ten post na później, by mieć prostą instrukcję krok po kroku pod ręką przy zmianie telefonu.\n\nSzukasz sprawdzonego iPhone'a z pewnego źródła w Dzierżoniowie, Świdnicy czy Bielawie? Napisz do nas w wiadomości prywatnej – dobierzemy model dla Ciebie i pomożemy zgrać dane na miejscu.\n\n#poradaapple #icloud #używanyiphone #dzierżoniów #bielawa #świdnica #ząbkowiceśląskie #wrocław",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  }
+ ]
+}

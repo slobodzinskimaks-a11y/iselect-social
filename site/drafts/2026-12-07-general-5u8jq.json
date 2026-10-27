@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-07-general-5u8jq",
+ "weekStart": "2026-12-07",
+ "mode": "general",
+ "title": "Treści ogólne",
+ "createdAt": "2026-12-07T11:07:50.266Z",
+ "collaborators": [
+  "szymon_igg",
+  "majster_wihajsters"
+ ],
+ "publishHour": 21,
+ "items": [
+  {
+   "id": "2026-12-07-reel-hook-u8jq",
+   "kind": "reel_hook",
+   "label": "Rolka – hook sprzedażowy",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-12-07",
+   "dateLabel": "poniedziałek 7.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-12-07-general-5u8jq/2026-12-07-reel-hook-u8jq-v1/reel.mp4",
+    "cover": "media/drafts/2026-12-07-general-5u8jq/2026-12-07-reel-hook-u8jq-v1/cover.jpg"
+   },
+   "caption": "Pewność i bezpieczeństwo w sklepie z aplikacjami to podstawa, ale czasami nawet oficjalne źródła potrafią zaskoczyć.\n\nPrzez około pół roku w oficjalnym sklepie App Store znajdowała się aplikacja szpiegowska „MySupport”. Program podszywał się pod proste narzędzie do diagnozowania sieci i zasięgu komórkowego, zbierając poufne dane.\n\nRegularnie czyść pamięć telefonu i usuwaj aplikacje, z których nie korzystasz. A jeśli szukasz pewnego, wyczyszczonego i zresetowanego do ustawień fabrycznych urządzenia – napisz do nas na DM!\n\nSklep iSelect Dzierżoniów – zapraszamy mieszkańców miast Bielawa, Świdnica, Pieszyce i okolic.\n\n#iphone #bezpieczeństwo #appstore #używanyiphone #dzierżoniów",
+   "music": {
+    "mood": "tajemniczy, dynamiczny news",
+    "tempo": "szybkie",
+    "ideas": [
+     "cyberpunk synthwave news",
+     "dark bass trend instagram"
+    ]
+   },
+   "angle": "News o bezpieczeństwie w App Store",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-08-story-u8jq",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-08",
+   "dateLabel": "wtorek 8.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-07-general-5u8jq/2026-12-08-story-u8jq-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-09-carousel-offer-u8jq",
+   "kind": "carousel_offer",
+   "label": "Karuzela – oferta",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-09",
+   "dateLabel": "środa 9.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-09-carousel-offer-u8jq-v1/slide01.jpg",
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-09-carousel-offer-u8jq-v1/slide02.jpg",
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-09-carousel-offer-u8jq-v1/slide03.jpg",
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-09-carousel-offer-u8jq-v1/slide04.jpg",
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-09-carousel-offer-u8jq-v1/slide05.jpg"
+    ]
+   },
+   "caption": "Chcesz zmienić telefon na lepszy, ale nie masz ochoty użerać się z kupującymi na portalach ogłoszeniowych?\n\nW iSelect przyjmujemy telefony w rozliczeniu! Oddajesz swój dotychczasowy sprzęt, dopłacasz różnicę i wychodzisz z nowszym modelem.\n\nJak to zrobić?\n1. Napisz do nas wiadomość prywatną (DM).\n2. Podaj model, stan i pojemność swojego obecnego telefonu.\n3. Napisz, jakiego iPhone'a szukasz.\n\nDziałamy stacjonarnie w Dzierżoniowie oraz wysyłkowo (Świdnica, Bielawa, Ząbkowice Śląskie, Wrocław i cała Polska).\n\n#używanyiphone #dzierżoniów #wymianatelefonu #bielawa #świdnica #skupiphone",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-10-story-u8jq",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-10",
+   "dateLabel": "czwartek 10.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-07-general-5u8jq/2026-12-10-story-u8jq-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-11-reel-angle-u8jq",
+   "kind": "reel_angle",
+   "label": "Rolka – inny kąt (POV / porównanie)",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-12-11",
+   "dateLabel": "piątek 11.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-12-07-general-5u8jq/2026-12-11-reel-angle-u8jq-v1/reel.mp4",
+    "cover": "media/drafts/2026-12-07-general-5u8jq/2026-12-11-reel-angle-u8jq-v1/cover.jpg"
+   },
+   "caption": "Nie musisz wydawać pieniędzy na płatne aplikacje z filtrami retro, żeby uzyskać klimatyczne zdjęcia jak z aparatu analogowego.\n\nWystarczy odpowiednia konfiguracja wbudowanych stylów fotograficznych i obniżenie korekty ekspozycji (np. do -0.7 EV) bezpośrednio w systemowym aparacie iOS!\n\nSzukasz modelu z genialnym aparatem do zdjęć? Napisz do nas na DM – dobierzemy idealnego iPhone'a dla Twoich potrzeb.\n\niSelect Dzierżoniów – uczciwy sprzęt w Twoim mieście.\n\n#fotografiaiphone #trikiiphone #używanyiphone #dzierżoniów #poradyapple",
+   "music": {
+    "mood": "chill, lo-fi, estetyczny",
+    "tempo": "średnie",
+    "ideas": [
+     "lofi hip hop beat cozy",
+     "chill aesthetic vintage vibe track"
+    ]
+   },
+   "angle": "Trik w aparacie na styl analogowy",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-12-story-u8jq",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-12",
+   "dateLabel": "sobota 12.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-07-general-5u8jq/2026-12-12-story-u8jq-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-13-carousel-value-u8jq",
+   "kind": "carousel_value",
+   "label": "Karuzela – wiedza do zapisania",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-13",
+   "dateLabel": "niedziela 13.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-13-carousel-value-u8jq-v1/slide01.jpg",
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-13-carousel-value-u8jq-v1/slide02.jpg",
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-13-carousel-value-u8jq-v1/slide03.jpg",
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-13-carousel-value-u8jq-v1/slide04.jpg",
+     "media/drafts/2026-12-07-general-5u8jq/2026-12-13-carousel-value-u8jq-v1/slide05.jpg"
+    ]
+   },
+   "caption": "Szukasz idealnego prezentu technicznego i zastanawiasz się, co da większą wartość?\n\nChociaż nowe zegarki Apple Watch kuszą funkcjami fitness, to zadbany, używany iPhone zawsze wygrywa pod kątem praktyczności. To urządzenie główne ze świetnym aparatem i baterią, z którego korzysta się setki razy dziennie.\n\nChcesz kupić sprawdzony telefon w Dzierżoniowie lub okolicy? Napisz do nas na DM! Doradzimy najlepszy model w Twoim budżecie i wycenimy Twój obecny telefon w rozliczeniu.\n\n#prezent #używanyiphone #applewatch #dzierżoniów #świdnica #bielawa #zakupy",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  }
+ ]
+}

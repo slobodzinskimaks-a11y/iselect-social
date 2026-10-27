@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-14-general-5x9o2",
+ "weekStart": "2026-12-14",
+ "mode": "general",
+ "title": "Treści ogólne",
+ "createdAt": "2026-12-14T11:14:27.406Z",
+ "collaborators": [
+  "szymon_igg",
+  "majster_wihajsters"
+ ],
+ "publishHour": 21,
+ "items": [
+  {
+   "id": "2026-12-14-reel-hook-x9o2",
+   "kind": "reel_hook",
+   "label": "Rolka – hook sprzedażowy",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-12-14",
+   "dateLabel": "poniedziałek 14.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-12-14-general-5x9o2/2026-12-14-reel-hook-x9o2-v1/reel.mp4",
+    "cover": "media/drafts/2026-12-14-general-5x9o2/2026-12-14-reel-hook-x9o2-v1/cover.jpg"
+   },
+   "caption": "iPhone 18 Pro w polskich elektromarketach potaniał aż o 1000 zł. Portale technologiczne alarmują: ten flagowiec nigdy w historii nie był u nas tak tani.\n\nCzy warto teraz rzucać się na zakupy w markecie? Spadek cen najnowszych modeli zawsze pociąga za sobą rynek wtórny. Starsze serie z linii Pro stają się jeszcze bardziej opłacalne i dostępne w bezkonkurencyjnych kwotach.\n\nPlanujesz zmianę smartfona przed końcem roku? Szukasz konkretnego modelu bez przepłacania w salonie?\n\nNapisz do nas w wiadomości prywatnej, jaki iPhone Cię interesuje – sprawdzimy dostępność lub znajdziemy idealny egzemplarz. Działamy stacjonarnie w Dzierżoniowie oraz wysyłkowo (Świdnica, Bielawa, Wrocław).\n\n#iphone #uzywanyiphone #dzierzoniow #technologia #promocja",
+   "music": {
+    "mood": "dynamiczny, technologiczny, newsowy",
+    "tempo": "średnie",
+    "ideas": [
+     "Tech synth wave beat",
+     "Trending news audio instagram",
+     "Electronic chill bass"
+    ]
+   },
+   "angle": "News z rynkowym komentarzem o rekordowej obniżce",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-15-story-x9o2",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-15",
+   "dateLabel": "wtorek 15.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-14-general-5x9o2/2026-12-15-story-x9o2-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-16-carousel-offer-x9o2",
+   "kind": "carousel_offer",
+   "label": "Karuzela – oferta",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-16",
+   "dateLabel": "środa 16.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-16-carousel-offer-x9o2-v1/slide01.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-16-carousel-offer-x9o2-v1/slide02.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-16-carousel-offer-x9o2-v1/slide03.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-16-carousel-offer-x9o2-v1/slide04.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-16-carousel-offer-x9o2-v1/slide05.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-16-carousel-offer-x9o2-v1/slide06.jpg"
+    ]
+   },
+   "caption": "Kupowanie używanego iPhone'a na portalach z ogłoszeniami to często loteria: blokady ratalne, ukryte wady ekranu czy nieoryginalne baterie.\n\nW iSelect robimy to inaczej – po ludzku i bez ściemy. Jeśli planujesz zmianę telefonu:\n\n1. Napisz do nas, jakiego modelu i w jakim budżecie szukasz.\n2. Przyjmujemy telefony w rozliczeniu – wyceniamy Twój obecny smartfon, a Ty dopłacasz jedynie różnicę.\n3. Otrzymujesz sprzęt dokładnie opisany, ze szczerym stanem wizualnym i technicznym.\n\nSpotkasz nas stacjonarnie w Dzierżoniowie (zapraszamy też klientów z okolic: Bielawa, Pieszyce, Świdnica, Ząbkowice Śląskie, Wrocław) lub wyślemy paczkę pod Twoje drzwi.\n\nNapisz na DM: jaki model chodzi Ci po głowie?\n\n#iselect #dzierzoniow #uzywanyiphone #wymieniphone #applepolska",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-17-story-x9o2",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-17",
+   "dateLabel": "czwartek 17.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-14-general-5x9o2/2026-12-17-story-x9o2-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-18-reel-angle-x9o2",
+   "kind": "reel_angle",
+   "label": "Rolka – inny kąt (POV / porównanie)",
+   "format": "reel",
+   "auto": false,
+   "date": "2026-12-18",
+   "dateLabel": "piątek 18.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "video": "media/drafts/2026-12-14-general-5x9o2/2026-12-18-reel-angle-x9o2-v1/reel.mp4",
+    "cover": "media/drafts/2026-12-14-general-5x9o2/2026-12-18-reel-angle-x9o2-v1/cover.jpg"
+   },
+   "caption": "Statystyczny smartfon leżący w szufladzie traci na wartości każdego miesiąca, a jego bateria ulega głębokiemu rozładowaniu i nieodwracalnej degradacji chemicznej.\n\nTrzymanie sprawnego urządzenia „na wszelki wypadek” przez 2–3 lata sprawia, że gdy w końcu postanowisz go sprzedać, bateria będzie do wymiany, a cena rynkowa spadnie o połowę.\n\nZnacznie rozsądniejszy ruch? Zamienić go na gotówkę lub zostawić w rozliczeniu przy zakupie nowszego modelu.\n\nPrzyjmujemy smartfony w rozliczeniu w Dzierżoniowie oraz wysyłkowo. Masz leżący telefon? Napisz do nas w DM model i stan – sprawdzimy, ile możesz na nim odzyskać.\n\n#iphone #smartfon #applepolska #dzierzoniow #technologia #bateria",
+   "music": {
+    "mood": "tajemniczy, dynamiczny, uświadamiający",
+    "tempo": "średnie",
+    "ideas": [
+     "Dark ambient electronic beat",
+     "Deep tech house rhythm",
+     "Trending reel sound advice"
+    ]
+   },
+   "angle": "Błąd, który robi każdy (utrata wartości i niszczenie baterii",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-19-story-x9o2",
+   "kind": "story",
+   "label": "Relacja",
+   "format": "story",
+   "auto": true,
+   "date": "2026-12-19",
+   "dateLabel": "sobota 19.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "image": "media/drafts/2026-12-14-general-5x9o2/2026-12-19-story-x9o2-v1/story.jpg"
+   },
+   "caption": "",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  },
+  {
+   "id": "2026-12-20-carousel-value-x9o2",
+   "kind": "carousel_value",
+   "label": "Karuzela – wiedza do zapisania",
+   "format": "carousel",
+   "auto": true,
+   "date": "2026-12-20",
+   "dateLabel": "niedziela 20.12",
+   "status": "review",
+   "version": 1,
+   "media": {
+    "slides": [
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-20-carousel-value-x9o2-v1/slide01.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-20-carousel-value-x9o2-v1/slide02.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-20-carousel-value-x9o2-v1/slide03.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-20-carousel-value-x9o2-v1/slide04.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-20-carousel-value-x9o2-v1/slide05.jpg",
+     "media/drafts/2026-12-14-general-5x9o2/2026-12-20-carousel-value-x9o2-v1/slide06.jpg"
+    ]
+   },
+   "caption": "Dlaczego używany iPhone traci na wartości znacznie wolniej niż konkurencyjne smartfony?\n\nGrudniowe analizy rynku wtórnego potwierdzają: przepaść w spadku cen po pierwszym roku nadal działa mocno na korzyść Apple. Używany iPhone to wciąż stosunkowo twarda waluta.\n\nSkłada się na to kilka czynników:\n✔ Wieloletnie wsparcie aktualizacjami bez spowalniania systemu\n✔ Olbrzymi popyt na rynku wtórnym\n✔ Przewidywalność i łatwość późniejszej odsprzedaży\n\nDzięki temu wymiana sprzętu co 1–2 lata nie rujnuje portfela – zwłaszcza jeśli oddajesz swój stary telefon w rozliczeniu.\n\nPlanujesz zakup używanego iPhone'a? Odezwij się do nas w DM na @iselect_hub – pomożemy dobrać model, który nie straci na wartości i posłuży Ci przez lata. Działamy w Dzierżoniowie oraz wysyłkowo.\n\n#iphone #uzywanyiphone #poradnikapple #dzierzoniow #swidnica #wroclaw",
+   "music": null,
+   "angle": "",
+   "notes": [],
+   "permalink": null
+  }
+ ]
+}
